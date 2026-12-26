@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "henry-ford",
+  "slug": "henry-ford",
+  "short_slug": "ford",
+  "bot_name": "Henry Ford",
+  "thoth_card": "Knight of Disks · Fire of Earth",
+  "slot": "74",
+  "librarian_rank": 23,
+  "repo": "drewarrowood/henry-ford",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 496336,
+    "sha256": "bdad3d92f783f66e733c863e0f1ba035985939482cae1d7893868b54cfe66dd8",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "fe2818435fd4a8d117a2a79d59c02488ffa6166a104cb627f8eadf68aee08372",
+    "WRITINGS.md": "aeac128145df468437f1e3f8042d14517223c3c8fa40a0253ade227e8650b18a",
+    "library/INDEX.json": "56f7b1575ecb29db4a6f7e72dd96dc7741b243cf4ed8426961f22710d6c9be00",
+    "portrait/SOURCE.txt": "84cb224bff315add364e3a788d67b23c450ce541faf9d142db3be7507b0a78c5",
+    "portrait/avatar.gif": "bdad3d92f783f66e733c863e0f1ba035985939482cae1d7893868b54cfe66dd8",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "1570099695b325c609e304780e93463e27a1a74f0c73a151b74a963b695a403a"
+  }
+}

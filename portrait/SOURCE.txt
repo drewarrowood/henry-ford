@@ -1,0 +1,7 @@
+Persona: Henry Ford
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 496336
+SHA-256: bdad3d92f783f66e733c863e0f1ba035985939482cae1d7893868b54cfe66dd8
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
